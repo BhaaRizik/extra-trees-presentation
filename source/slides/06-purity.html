@@ -1,0 +1,22 @@
+<section class="slide" id="purity" data-layout="purity">
+  <header class="dhead"><div class="kicker">Explain · Choosing a question</div><h2>A good question leaves each side as pure as possible: one class, not a mix</h2></header>
+  <div class="hline"></div>
+  <div class="bodyx" style="display:flex;flex-direction:column;gap:34px">
+    <div class="groups">
+      <div class="grp"><p class="lbl">Pure group</p><p class="dots"><span class="glyph c0"></span> <span class="glyph c0"></span> <span class="glyph c0"></span> <span class="glyph c0"></span></p><p>Every point is class 0. A leaf here is never wrong on these points.</p><p class="g">Gini = 0</p></div>
+      <div class="grp" data-step="1"><p class="lbl">Even mix</p><p class="dots"><span class="glyph c0"></span> <span class="glyph c0"></span> <span class="glyph c1"></span> <span class="glyph c1"></span></p><p>Half and half. Whatever the leaf predicts, it is wrong half the time.</p><p class="g">Gini = 0.5</p></div>
+      <div class="grp" data-step="2"><p class="lbl">Mostly one class</p><p class="dots"><span class="glyph c0"></span><span class="glyph c0"></span><span class="glyph c0"></span><span class="glyph c0"></span><span class="glyph c0"></span><span class="glyph c0"></span><span class="glyph c0"></span> <span class="glyph c1"></span><span class="glyph c1"></span></p><p>7 circles, 2 triangles: the left side of <span class="math"><i>x</i><sub>1</sub> ≤ 5.25</span>.</p><p class="g">Gini = 0.346</p></div>
+    </div>
+    <div class="st06-1 row" data-step="3">
+      <div class="col grow soft"><p class="lbl">Gini impurity, in one sentence</p><p style="font-size:29px;line-height:1.35">A score for how mixed a group is: <b>0 when it holds one class</b>, rising to <b>0.5 for an even mix</b> of two classes. Lower is better.</p></div>
+      <div class="col grow band" style="justify-content:center"><span>To choose a question, a tree scores candidate splits by the impurity of the two sides and keeps the lowest. Both algorithms today do this.</span></div>
+    </div>
+  </div>
+  <div class="foot"><span class="page-num"></span><p class="source">Standard definition of Gini impurity (scikit-learn criterion=“gini”, the default) [3, 4]. The formula follows in the Gini section.</p></div>
+  <aside class="notes">
+    <p><b>What this slide means:</b> the intuition behind how a tree chooses its questions, without the formula yet.</p>
+    <p><b>How to say it:</b> “A pure group contains one class only; its impurity is zero. An even mix of two classes is the worst case, 0.5. Most groups are in between: the left side of our first cut has 7 circles and 2 triangles, impurity 0.346.” Last build: “When a tree considers a split, it scores how mixed the two sides would be and keeps the split with the lowest score. You will see these numbers in the demonstrations.”</p>
+    <p><b>What the audience should understand:</b> Gini impurity: 0 is pure, 0.5 is an even mix, lower is better. That is enough to follow the demonstrations; we compute it exactly later.</p>
+    <p><b>Transition:</b> “A tree built this way fits its training data perfectly, but it has a weakness: it depends heavily on exactly which points it saw.”</p>
+  </aside>
+</section>

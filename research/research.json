@@ -1,0 +1,15 @@
+{
+  "mode": "A",
+  "modeName": "USER_PROVIDED_SOURCES",
+  "topic": "Extremely Randomized Trees vs Random Forest: can more randomness improve generalization?",
+  "createdAt": "2026-12-19T16:40:58.665Z",
+  "externalSearchAuthorized": false,
+  "authorizations": [
+    {
+      "scope": "publisher PDF of source W1 (link.springer.com)",
+      "detail": "read the full text of the cited paper; no other external research",
+      "grantedBy": "user",
+      "at": "2026-12-19"
+    }
+  ]
+}

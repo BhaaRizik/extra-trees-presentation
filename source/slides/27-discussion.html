@@ -1,0 +1,33 @@
+<section class="slide" id="discussion" data-layout="discussion">
+  <header class="dhead"><div class="kicker">Discussion</div><h2>What the results mean, and what one synthetic dataset cannot tell us</h2></header>
+  <div class="hline"></div>
+  <div class="bodyx"><div class="row" style="gap:56px">
+    <div class="col grow">
+      <p class="lbl">Interpretation</p>
+      <ol class="steplist" style="margin-top:10px">
+        <li>The mechanism works as theory predicts: random thresholds made trees <b>less alike</b> (correlation 0.57 → 0.41) and <b>halved the variance</b>.</li>
+        <li data-step="1">The price is real: each tree is <b>slightly weaker</b>, and with very shallow trees the bias dominates.</li>
+        <li data-step="1">Net effect when only the threshold rule differs: <b>+0.17 to +0.58 points</b>. Small, but consistent across fresh data.</li>
+        <li data-step="1">Bootstrap is randomness too. With defaults the order flips (<b>−0.20</b>), so “Extra Trees vs Random Forest” is partly “bootstrap vs no bootstrap”.</li>
+      </ol>
+    </div>
+    <div class="st27-1 col soft" data-step="1">
+      <p class="lbl">Limitations</p>
+      <ul style="margin:8px 0 0;padding-left:26px;font-size:25px;line-height:1.36">
+        <li>One synthetic dataset with 2 features; real data can behave differently.</li>
+        <li>All gaps are under one percentage point.</li>
+        <li>Fit times come from one laptop.</li>
+        <li>We tuned nothing for either model beyond the settings shown.</li>
+        <li>The paper’s own experiments were not reviewed here; we cite only its algorithm.</li>
+        <li>The demonstrations are simplified teaching versions, not scikit-learn’s code.</li>
+      </ul>
+    </div>
+  </div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Our notebook, sections D–H. Geurts et al. (2006) [1]: Section 2 and Table 1 only.</p></div>
+  <aside class="notes">
+    <p><b>What this slide means:</b> it separates what we learned from how far it reaches.</p>
+    <p><b>How to say it:</b> “Our results fit the theory. Random thresholds made the trees less correlated and cut the variance in half. Each tree got a little worse, and when trees are very shallow that loss dominates. When we compare fairly, with only the threshold rule different, Extra Trees gains between 0.17 and 0.58 points. With default settings Random Forest is ahead, because bootstrap is itself a strong source of randomness.” Then limitations, honestly: “This is one synthetic dataset with two features. The gaps are small. We did not tune either model. And the demonstrations you saw are teaching versions written for this talk.”</p>
+    <p><b>What the audience should understand:</b> the evidence supports a careful “yes, it can help”, not “Extra Trees is better”.</p>
+    <p><b>Transition:</b> “So, the answer to our question.”</p>
+  </aside>
+</section>

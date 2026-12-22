@@ -1,0 +1,24 @@
+<section class="slide" id="classification" data-layout="classification">
+  <header class="dhead"><div class="kicker">Explain · Classification</div><h2>Classification means predicting a class from measured features</h2></header>
+  <div class="hline"></div>
+  <div class="bodyx"><div class="row">
+    <div class="col" style="width:760px"><!--FIG:teach-scatter--><svg class="tvfig" viewBox="0 0 720 720" width="760" height="760" role="img" aria-label="Sixteen training points: eight class 0 circles and eight class 1 triangles, on features x1 and x2"><rect x="64" y="64" width="592" height="592" class="tv-frame"/><text x="64" y="686" text-anchor="middle" class="tv-tick">0</text><text x="52" y="663" text-anchor="end" class="tv-tick">0</text><text x="182.4" y="686" text-anchor="middle" class="tv-tick">2</text><text x="52" y="544.6" text-anchor="end" class="tv-tick">2</text><text x="300.8" y="686" text-anchor="middle" class="tv-tick">4</text><text x="52" y="426.2" text-anchor="end" class="tv-tick">4</text><text x="419.2" y="686" text-anchor="middle" class="tv-tick">6</text><text x="52" y="307.8" text-anchor="end" class="tv-tick">6</text><text x="537.6" y="686" text-anchor="middle" class="tv-tick">8</text><text x="52" y="189.4" text-anchor="end" class="tv-tick">8</text><text x="656" y="686" text-anchor="middle" class="tv-tick">10</text><text x="52" y="71" text-anchor="end" class="tv-tick">10</text><text x="678" y="690" text-anchor="start" class="tv-axis on">x₁</text><text x="52" y="36" text-anchor="end" class="tv-axis on">x₂</text><circle cx="123.2" cy="212" r="13" class="tv-c0"/><circle cx="182.4" cy="330.4" r="13" class="tv-c0"/><circle cx="212" cy="152.8" r="13" class="tv-c0"/><circle cx="271.2" cy="271.2" r="13" class="tv-c0"/><circle cx="152.8" cy="478.4" r="13" class="tv-c0"/><circle cx="330.4" cy="537.6" r="13" class="tv-c0"/><circle cx="448.8" cy="182.4" r="13" class="tv-c0"/><circle cx="360" cy="300.8" r="13" class="tv-c0"/><path d="M389.6 374.0 L403.3 399.0 L376.0 399.0 Z" class="tv-c1"/><path d="M448.8 492.4 L462.4 517.4 L435.2 517.4 Z" class="tv-c1"/><path d="M508 314.8 L521.6 339.8 L494.4 339.8 Z" class="tv-c1"/><path d="M567.2 433.2 L580.9 458.2 L553.6 458.2 Z" class="tv-c1"/><path d="M537.6 226.0 L551.3 251.0 L524.0 251.0 Z" class="tv-c1"/><path d="M241.6 581.2 L255.3 606.2 L227.9 606.2 Z" class="tv-c1"/><path d="M478.4 610.8 L492.0 635.8 L464.8 635.8 Z" class="tv-c1"/><path d="M300.8 403.6 L314.4 428.6 L287.2 428.6 Z" class="tv-c1"/><g class="tv-ann"><text x="176.8" y="486.4">(1.5, 3.0) → class 0</text><line x1="531.6" y1="223.6" x2="507.6" y2="131.2"/><text x="503.6" y="123.2" text-anchor="end">(8.0, 7.0) → class 1</text></g></svg><!--/FIG--></div>
+    <div class="col grow">
+      <dl class="defs">
+        <dt>Example</dt><dd>One thing we want to classify: here, one point.</dd>
+        <dt>Feature</dt><dd>A number that describes the example: <i class="math">x</i><sub>1</sub> and <i class="math">x</i><sub>2</sub>.</dd>
+        <dt>Class</dt><dd>The answer we want: class 0 <span class="glyph c0"></span> or class 1 <span class="glyph c1"></span>.</dd>
+        <dt data-step="1">Training data</dt><dd data-step="1">Examples whose class we already know: 16 points, 8 of each class.</dd>
+        <dt data-step="1">Classifier</dt><dd data-step="1">A rule learned from the training data that gives a class for <i>any</i> point.</dd>
+      </dl>
+      <p class="st03-1 band" data-step="1"><span>These 16 points are our running example: every algorithm today is shown on them.</span></p>
+    </div>
+  </div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Teaching data: 16 hand-placed points, also in the notebook (section T).</p></div>
+  <aside class="notes">
+    <p><b>What this slide means:</b> it introduces the vocabulary we will use for the rest of the talk, on one small dataset.</p>
+    <p><b>How to say it:</b> “Each point is an example. It has two features, x1 and x2, which are just two numbers, its position. Each point also has a class: blue circles are class 0, orange triangles class 1.” Point at the two labelled points. “The training data are the examples whose class we know. A classifier is a rule we learn from them, which must give a class for any point, also ones we have not seen.”</p>
+    <p><b>What the audience should understand:</b> feature, class, training data and classifier. Make sure they remember these 16 points: the demonstrations later use exactly these.</p>
+    <p><b>Transition:</b> “A classifier that is perfect on these 16 points is easy to build. The hard part is being right on new points.”</p>
+  </aside>
+</section>

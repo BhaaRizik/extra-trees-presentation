@@ -1,0 +1,26 @@
+{
+  "name": "extra-trees",
+  "title": "Extremely Randomized Trees: Can More Randomness Improve Generalization?",
+  "lang": "en",
+  "createdAt": "2026-12-19T16:40:58.631Z",
+  "stage": "delivered",
+  "researchMode": "A",
+  "approvals": {
+    "storyline": "2026-12-21: v2 structure directed by the user in the redesign brief (30 slides); v1 approved 2026-12-19",
+    "design": "2026-12-19: Concept A Partition, subtle motion"
+  },
+  "files": {
+    "brief": "brief.md",
+    "storyline": "storyline.md",
+    "design": "design-proposal.md",
+    "approvals": "approvals.md",
+    "quality": "quality-report.md",
+    "readme": "README.md"
+  },
+  "version": 2,
+  "deliverables": {
+    "html": "presentation.html",
+    "notebook": "notebook/Extra_Trees_vs_Random_Forest.ipynb",
+    "pdf": "presentation.pdf"
+  }
+}

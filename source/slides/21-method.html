@@ -1,0 +1,30 @@
+<section class="slide" id="method" data-layout="method">
+  <header class="dhead"><div class="kicker">Experiment · method</div><h2>We tested one question at a time, and we label every result by how it was produced</h2></header>
+  <div class="hline"></div>
+  <div class="bodyx"><div class="row" style="gap:56px">
+    <div class="col" style="width:640px">
+      <div class="blk"><p class="lbl">Data</p><p>Two half-moons: <b>400 points</b>, 2 features, noise 0.25 (scikit-learn <span class="math">make_moons</span>). Stratified split: <b>280 training</b>, <b>120 test</b> points.</p></div>
+      <div class="blk"><p class="lbl">Models</p><p>scikit-learn 1.10.0, <span class="k-et">ExtraTreesClassifier</span> and <span class="k-rf">RandomForestClassifier</span>, 100 trees, fixed random seeds.</p></div>
+      <div class="blk"><p class="lbl">Rule</p><p>Change one setting at a time; judge only on data the model did not train on.</p></div>
+      <p class="figcap" style="margin-top:auto">Everything runs in the notebook Extra_Trees_vs_Random_Forest.ipynb (Google Colab ready).</p>
+    </div>
+    <div class="col grow" data-step="1">
+      <p class="lbl">Four kinds of result: look for these labels</p>
+      <table class="cmp" style="margin-top:8px">
+        <tbody>
+          <tr><th><span class="tagx def">Defaults</span></th><td>Each model with scikit-learn’s default settings. The models then differ in <b>two</b> ways: threshold rule and bootstrap.</td></tr>
+          <tr><th><span class="tagx ctl"><span>Controlled</span></span></th><td>Bootstrap set the same in both, so only the threshold rule differs. This isolates the question.</td></tr>
+          <tr><th><span class="tagx">One split</span></th><td>One train/test split, 120 test points. Quick, but noisy: 1 point = 0.83 percentage points.</td></tr>
+          <tr><th><span class="tagx">Averaged</span></th><td>Repeated over 20 seeds, 40 fresh training sets, or cross-validation folds, with the spread shown.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Our notebook, sections A–H. Fresh data in section F: 40 new training sets of 280 points and 10,000 new test points from the same generator.</p></div>
+  <aside class="notes">
+    <p><b>What this slide means:</b> the experimental design, and a labelling system that the next slides use.</p>
+    <p><b>How to say it:</b> “Our data is a classic toy problem, two interleaved half-moons with noise, 400 points, split 280 for training and 120 for testing. Both models come from scikit-learn, with 100 trees.” Then the table: “Watch for two distinctions. First, defaults versus controlled. With defaults the models differ in two ways at once, so a difference cannot be credited to the random thresholds alone. In controlled comparisons we give both the same bootstrap setting. Second, one split versus averaged. With 120 test points, one point is almost a whole percentage point, so single-split results are noisy. Averaged results repeat the experiment many times.”</p>
+    <p><b>What the audience should understand:</b> how to read the labels on each experiment slide, and why a single split is not proof.</p>
+    <p><b>Transition:</b> “First, the simplest test: one split, default settings.”</p>
+  </aside>
+</section>

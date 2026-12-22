@@ -1,0 +1,69 @@
+{
+  "mode": "A",
+  "sources": [
+    {
+      "id": "W1",
+      "title": "Extremely randomized trees",
+      "url": "https://doi.org/10.1007/s10994-006-6226-1",
+      "file": null,
+      "type": "paper",
+      "publisher": "Springer, Machine Learning 63(1), 3-42",
+      "author": "Geurts, P.; Ernst, D.; Wehenkel, L.",
+      "published": "2006-03-02",
+      "accessed": "2026-12-19",
+      "origin": "user-provided",
+      "status": "ok",
+      "reliability": "high",
+      "extract": "sources/W1-extremely-randomized-trees.md",
+      "notes": "Abstract page plus publisher PDF pp. 3-7 (Sections 1, 2.1, Table 1) read on 2026-12-19 with the user's permission. Later sections (empirical results, bias/variance study) were not read."
+    },
+    {
+      "id": "W2",
+      "title": "ExtraTreesClassifier",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.ExtraTreesClassifier.html",
+      "file": null,
+      "type": "documentation",
+      "publisher": "scikit-learn",
+      "author": "scikit-learn developers",
+      "published": "unknown",
+      "accessed": "2026-12-19",
+      "origin": "user-provided",
+      "status": "ok",
+      "reliability": "high",
+      "extract": "sources/W2-extratreesclassifier.md",
+      "notes": "scikit-learn 1.10.0 documentation; page carries no publication date"
+    },
+    {
+      "id": "W3",
+      "title": "RandomForestClassifier",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html",
+      "file": null,
+      "type": "documentation",
+      "publisher": "scikit-learn",
+      "author": "scikit-learn developers",
+      "published": "unknown",
+      "accessed": "2026-12-19",
+      "origin": "user-provided",
+      "status": "ok",
+      "reliability": "high",
+      "extract": "sources/W3-randomforestclassifier.md",
+      "notes": "scikit-learn 1.10.0 documentation; page carries no publication date"
+    },
+    {
+      "id": "W4",
+      "title": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "file": null,
+      "type": "documentation",
+      "publisher": "scikit-learn",
+      "author": "scikit-learn developers",
+      "published": "unknown",
+      "accessed": "2026-12-19",
+      "origin": "user-provided",
+      "status": "ok",
+      "reliability": "high",
+      "extract": "sources/W4-1-11-ensembles-gradient-boosting-random-forests-bagging-voti.md",
+      "notes": "scikit-learn 1.10.0 documentation; page carries no publication date"
+    }
+  ]
+}

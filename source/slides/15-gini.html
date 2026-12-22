@@ -1,0 +1,28 @@
+<section class="slide" id="gini" data-layout="gini">
+  <header class="dhead"><div class="kicker">Gini impurity · the formula</div><h2>Gini impurity is the chance that two points drawn from a group belong to different classes</h2></header>
+  <div class="hline"></div>
+  <div class="bodyx"><div class="row" style="gap:60px">
+    <div class="col" style="width:820px">
+      <p class="mathline" style="font-size:56px">Gini = 1 − <span style="font-size:1.1em">Σ</span><sub style="font-size:.5em">k</sub> <i>p</i><sub style="font-size:.55em">k</sub><sup style="font-size:.55em">2</sup></p>
+      <dl class="defs" style="margin-top:28px;font-size:27px">
+        <dt class="math" style="font-size:32px"><i>k</i></dt><dd>a class: here class 0 or class 1</dd>
+        <dt class="math" style="font-size:32px"><i>p<sub>k</sub></i></dt><dd>the share of points in the group that belong to class <i>k</i></dd>
+        <dt class="math" style="font-size:32px">Σ<sub>k</sub></dt><dd>add up over all classes</dd>
+      </dl>
+      <p style="margin-top:28px;font-size:27px;line-height:1.36"><i>p<sub>k</sub></i><sup>2</sup> is the chance that two points drawn at random (with replacement) are both class <i>k</i>. Subtracting all of these from 1 leaves the chance they <b>differ</b>: 0 for a pure group.</p>
+    </div>
+    <div class="col grow" style="gap:20px">
+      <p class="lbl">Worked examples</p>
+      <div class="soft" data-step="1"><p style="font-size:26px"><b>Pure</b>: 4 <span class="glyph c0"></span>, 0 <span class="glyph c1"></span></p><p class="mathline sm">1 − (4/4)² − (0/4)² = <b>0</b></p></div>
+      <div class="soft" data-step="2"><p style="font-size:26px"><b>Even mix</b>: 2 <span class="glyph c0"></span>, 2 <span class="glyph c1"></span></p><p class="mathline sm">1 − (2/4)² − (2/4)² = 1 − 0.25 − 0.25 = <b>0.5</b></p></div>
+      <div class="soft" data-step="3"><p style="font-size:26px"><b>Left of <span class="math"><i>x</i><sub>1</sub> ≤ 5.25</span></b>: 7 <span class="glyph c0"></span>, 2 <span class="glyph c1"></span> (9 points)</p><p class="mathline sm">1 − (7/9)² − (2/9)² = 1 − 0.605 − 0.049 = <b>0.346</b></p></div>
+    </div>
+  </div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Standard definition; scikit-learn’s default split criterion for both forests (criterion=“gini”) [2, 3]. Numbers from the 16 teaching points.</p></div>
+  <aside class="notes">
+    <p><b>What this slide means:</b> the exact formula behind the scores you saw in the demonstrations.</p>
+    <p><b>How to say it:</b> “p k is simply the fraction of the group that belongs to class k. Square it and you get the chance that two random draws from the group are both class k. Add those chances for every class and subtract from one: what is left is the chance that two random draws disagree. A pure group can never disagree, so its Gini is zero.” Then the three examples, one per press: pure gives 0; an even mix gives 0.5, the maximum for two classes; and the left side of our first split, 7 circles and 2 triangles, gives 0.346.</p>
+    <p><b>What the audience should understand:</b> every symbol in the formula, and that lower Gini means purer.</p>
+    <p><b>Transition:</b> “That scores one group. A split creates two groups, so we need one more step: weighting.”</p>
+  </aside>
+</section>

@@ -1,0 +1,13 @@
+<section class="slide s-play" id="playground" data-layout="playground">
+  <header class="dhead"><div class="kicker">Playground · try it yourself</div>
+    <h2>Change the settings and watch both algorithms respond</h2></header>
+  <div class="playground pa-interactive"></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Educational simulation on the 16 teaching points, computed live in the page. Settings on the left are simulation parameters; scikit-learn defaults are noted under each one.</p></div>
+  <aside class="notes">
+    <p><b>What this slide is:</b> an interactive version of the two demonstrations. It opens in “Compare side by side” so both algorithms advance together, one step at a time.</p>
+    <p><b>How to use it live:</b> Next and Previous move both sides one step; Play runs through on its own and Pause stops it; Restart goes back to step 1; “All steps” opens a list you can click. Good moments to stop: step 4 (about thirty dashed lines on the left, two on the right), step 6 (each side’s winning split), step 8 (the trees of each forest).</p>
+    <p><b>Settings to show:</b> raise “Random thresholds per feature” to 3 or 5: Extra Trees now has more candidates, so its best cut gets closer to Random Forest’s (this is an educational setting; scikit-learn draws one). Set “Features per split” to 1: each node now draws a single feature, which is the scikit-learn default for two features. Switch bootstrap on for Extra Trees: its trees now get bootstrap samples too. “New random draw” reruns everything with new random numbers.</p>
+    <p><b>What the audience should take away:</b> both algorithms combine many trees and pick features at random; they differ in how thresholds are chosen and in the default sampling.</p>
+    <p><b>Transition:</b> “Both algorithms rely on one score to choose a split: Gini impurity. Let us look at it properly.” Use the arrow key or the bottom bar to leave the slide.</p>
+  </aside>
+</section>

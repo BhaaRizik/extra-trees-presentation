@@ -1,0 +1,533 @@
+{
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "In scikit-learn Extra Trees, one random threshold is drawn per considered feature at a node, and the best of those splits is chosen",
+      "value": 1,
+      "unit": "random threshold per considered feature per node",
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W4"
+      ],
+      "quote": "During training, a random threshold will be chosen to split the non-missing values on. Then the non-missing values will be sent to the left and right child based on the randomly selected threshold, while the missing values will also be randomly sent to the left or right child. This is repeated for every feature considered at each split. The best split among these is chosen.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Wording sits in the missing-values paragraph of W2. W4 is consistent but never states the count. The paper's own count was not readable (W1 abstract only).",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F2",
+      "claim": "Extra Trees draws thresholds at random per candidate feature and keeps the best; it does not accept a random threshold blindly",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "thresholds are drawn at random for each candidate feature and the best of these randomly-generated thresholds is picked as the splitting rule",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Section 1.11.2.2",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F3",
+      "claim": "The paper describes the method as strongly randomizing both attribute and cut-point choice",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W1"
+      ],
+      "quote": "It essentially consists of randomizing strongly both attribute and cut-point choice while splitting a tree node.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Abstract",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F4",
+      "claim": "scikit-learn Random Forest uses the best-split strategy",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W3",
+        "W4"
+      ],
+      "quote": "Trees in the forest use the best split strategy, i.e. equivalent to passing splitter=\"best\" to the underlying DecisionTreeClassifier.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F5",
+      "claim": "Random Forest looks for the most discriminative thresholds, unlike Extra Trees",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "instead of looking for the most discriminative thresholds, thresholds are drawn at random",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Section 1.11.2.2. The pages read do not say how candidate points are enumerated (e.g. midpoints).",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F6",
+      "claim": "scikit-learn random forests use exact splitting, not binning",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "the scikit-learn implementation of random forests does not use binning and relies on exact splitting, which can be computationally expensive",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Written as a comparison with HGBT, not with Extra Trees",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F7",
+      "claim": "Both classes default to max_features='sqrt'",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "Changed in version 1.1: The default of max_features changed from \"auto\" to \"sqrt\".",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Signatures of both classes also show max_features='sqrt'",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F8",
+      "claim": "RandomForestClassifier defaults to bootstrap=True; ExtraTreesClassifier to bootstrap=False",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4",
+        "W2",
+        "W3"
+      ],
+      "quote": "in random forests, bootstrap samples are used by default (bootstrap=True) while the default strategy for extra-trees is to use the whole dataset (bootstrap=False)",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Signatures in W2 and W3 agree. It is a constructor parameter, so configurable.",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F9",
+      "claim": "scikit-learn forests average class probabilities instead of counting one vote per tree",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4",
+        "W2",
+        "W3"
+      ],
+      "quote": "the scikit-learn implementation combines classifiers by averaging their probabilistic prediction, instead of letting each classifier vote for a single class",
+      "confidence": "verified",
+      "conflicts": [
+        "W4 section 1.11.2.1 (HGBT comparison) also says 'random forests use a majority vote to predict the outcome'",
+        "requirements.md slide 6 table says 'Majority vote' for both"
+      ],
+      "notes": "See conflict C1. \"Original publication\" in this W4 passage is Breiman 2001, not Geurts et al.",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F10",
+      "claim": "The predicted class is the one with the highest mean probability across trees (both classes)",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "the predicted class is the one with highest mean probability estimate across the trees",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F11",
+      "claim": "Random forests reduce variance by combining diverse trees, sometimes with slightly more bias",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "Random forests achieve a reduced variance by combining diverse trees, sometimes at the cost of a slight increase in bias.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Section 1.11.2.1",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F12",
+      "claim": "Extra Trees usually reduces variance a bit more than Random Forest, with a slightly greater bias increase",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "This usually allows to reduce the variance of the model a bit more, at the expense of a slightly greater increase in bias",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Keep \"usually\"; tendency, not guarantee",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F13",
+      "claim": "Randomness yields somewhat decoupled errors, so averaging cancels some of them",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "The injected randomness in forests yield decision trees with somewhat decoupled prediction errors. By taking an average of those predictions, some errors can cancel out.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F14",
+      "claim": "Smaller max_features means greater variance reduction and greater bias increase",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "The lower the greater the reduction of variance, but also the greater the increase in bias.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Section 1.11.2.3",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F15",
+      "claim": "Both classes default to n_estimators=100, max_depth=None, min_samples_split=2",
+      "value": 100,
+      "unit": "trees (default n_estimators)",
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "n_estimators=100, *, criterion='gini', max_depth=None, min_samples_split=2",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F16",
+      "claim": "max_depth=None grows nodes until leaves are pure or smaller than min_samples_split",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "If None, then nodes are expanded until all leaves are pure or until all leaves contain less than min_samples_split samples.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F17",
+      "claim": "min_samples_split is the minimum number of samples needed to split an internal node",
+      "value": 2,
+      "unit": "samples (default)",
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "The minimum number of samples required to split an internal node",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F18",
+      "claim": "max_features is the number of features considered per split",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "The number of features to consider when looking for the best split",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F19",
+      "claim": "The split search may inspect more than max_features features until a valid partition is found",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "the search for a split does not stop until at least one valid partition of the node samples is found, even if it requires to effectively inspect more than max_features features",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "So \"exactly one candidate per node\" with max_features=1 needs the qualifier \"normally\"",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F20",
+      "claim": "More trees help with diminishing returns and higher compute time",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "The larger the better, but also the longer it will take to compute. In addition, note that results will stop getting significantly better beyond a critical number of trees.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "The docs do not say test accuracy rises monotonically",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F21",
+      "claim": "The paper names computational efficiency, besides accuracy, as the method's main strength",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W1"
+      ],
+      "quote": "Besides accuracy, the main strength of the resulting algorithm is computational efficiency.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Authors' abstract claim; no comparison figures readable. Does not support 'always faster'.",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F22",
+      "claim": "In the extreme case the paper's method builds 'totally randomized trees', independent of the training outputs",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W1"
+      ],
+      "quote": "In the extreme case, it builds totally randomized trees whose structures are independent of the output values of the learning sample.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "The abstract does not name K or say K=1",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F23",
+      "claim": "The randomization strength is tunable through a parameter",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W1"
+      ],
+      "quote": "The strength of the randomization can be tuned to problem specifics by the appropriate choice of a parameter.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Abstract does not name the parameter",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F24",
+      "claim": "The paper includes a bias/variance analysis",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W1"
+      ],
+      "quote": "A bias/variance analysis of the Extra-Trees algorithm is also provided",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Its results are in the unread body",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F25",
+      "claim": "Impurity decrease weights child impurities by child share of samples",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W2",
+        "W3"
+      ],
+      "quote": "N_t / N * (impurity - N_t_R / N_t * right_impurity - N_t_L / N_t * left_impurity)",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Consistent with the weighted Gini split formula in requirements.md",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F26",
+      "claim": "Parameter values should be cross-validated",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "geography": null,
+      "sources": [
+        "W4"
+      ],
+      "quote": "The best parameter values should always be cross-validated.",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F27",
+      "claim": "The original algorithm draws one uniformly random cut-point for each of the K selected attributes",
+      "value": null,
+      "unit": "",
+      "period": "2006",
+      "geography": "",
+      "sources": [
+        "W1"
+      ],
+      "quote": "Draw a random cut-point",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Read in the publisher PDF, Table 1, p. 6",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F28",
+      "claim": "The original algorithm keeps the split with the highest score among the K random splits",
+      "value": null,
+      "unit": "",
+      "period": "2006",
+      "geography": "",
+      "sources": [
+        "W1"
+      ],
+      "quote": "Return a split",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Read in the publisher PDF, Table 1, p. 6",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F29",
+      "claim": "The original algorithm grows each tree on the whole learning sample, not a bootstrap replica",
+      "value": null,
+      "unit": "",
+      "period": "2006",
+      "geography": "",
+      "sources": [
+        "W1"
+      ],
+      "quote": "uses the whole learning sample (rather than a bootstrap replica)",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Read in the publisher PDF, Sec. 2.1, p. 5",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F30",
+      "claim": "The full sample is used in order to minimize bias",
+      "value": null,
+      "unit": "",
+      "period": "2006",
+      "geography": "",
+      "sources": [
+        "W1"
+      ],
+      "quote": "motivated in order to minimize bias",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Read in the publisher PDF, Sec. 2.1, p. 6",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F31",
+      "claim": "The original algorithm aggregates trees by majority vote in classification and arithmetic average in regression",
+      "value": null,
+      "unit": "",
+      "period": "2006",
+      "geography": "",
+      "sources": [
+        "W1"
+      ],
+      "quote": "majority vote in classification problems and arithmetic average in regression problems",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Read in the publisher PDF, Sec. 2.1, p. 6",
+      "usedOnSlides": []
+    },
+    {
+      "id": "F32",
+      "claim": "Rationale: randomizing cut-point and attribute, combined with averaging, should reduce variance more strongly than weaker randomization schemes",
+      "value": null,
+      "unit": "",
+      "period": "2006",
+      "geography": "",
+      "sources": [
+        "W1"
+      ],
+      "quote": "should be able to reduce variance more strongly",
+      "confidence": "verified",
+      "conflicts": [],
+      "notes": "Read in the publisher PDF, Sec. 2.1, p. 6",
+      "usedOnSlides": []
+    }
+  ]
+}

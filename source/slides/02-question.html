@@ -1,0 +1,29 @@
+<section class="slide" id="question" data-layout="question">
+  <header class="dhead"><div class="kicker">The problem</div><h2>Our question: can building trees with more randomness make them better on new data?</h2></header>
+  <div class="hline"></div>
+  <div class="bodyx"><div class="row">
+    <div class="col" style="width:760px">
+      <p class="lbl">Research question</p>
+      <p style="font-size:44px;font-weight:600;line-height:1.2;letter-spacing:-.01em">Can introducing additional randomness into tree construction improve classification generalization?</p>
+      <p style="margin-top:34px;font-size:28px;line-height:1.38">Random Forest already uses randomness. <b class="k-et">Extra Trees</b> adds more: it picks the cut points of its questions at random. Is that a good idea?</p>
+      <p class="figcap" style="margin-top:auto">Geurts, Ernst &amp; Wehenkel (2006) introduced Extra Trees [1].</p>
+    </div>
+    <div class="col grow soft" style="padding:30px 40px">
+      <p class="lbl">How we will answer it</p>
+      <ol class="steplist" style="margin-top:12px">
+        <li><b>Explain</b> the ideas: classification, generalization, decision trees, ensembles</li>
+        <li><b>Demonstrate</b> Random Forest and Extra Trees step by step on the same 16 points</li>
+        <li><b>Compare</b> the two algorithms rule by rule, and try them in a playground</li>
+        <li><b>Experiment</b>: measure both on a dataset in our notebook</li>
+        <li><b>Conclude</b>: answer the question, with its limits</li>
+      </ol>
+    </div>
+  </div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">[1] Geurts, Ernst &amp; Wehenkel (2006), Machine Learning 63(1).</p></div>
+  <aside class="notes">
+    <p><b>What this slide means:</b> it states the exact question we were asked and the route we take to answer it.</p>
+    <p><b>How to say it:</b> read the question once, slowly. Then: “Random Forest, which many of you know, already uses randomness. Extra Trees adds more of it, in one specific place: the cut points. Before we can judge whether that helps, we need a few ideas, so we will build them up one at a time.” Point at the five steps on the right.</p>
+    <p><b>What the audience should understand:</b> “generalization” is the word that matters: we care about new data, not training data.</p>
+    <p><b>Transition:</b> “Let us start with the simplest idea: what is classification?”</p>
+  </aside>
+</section>

@@ -1,0 +1,24 @@
+{
+  "title": "Extremely Randomized Trees: Can More Randomness Improve Generalization?",
+  "lang": "en",
+  "dir": "ltr",
+  "motion": "subtle",
+  "transition": "fade",
+  "stepAnim": "fade",
+  "fonts": [
+    {
+      "id": "ibm-plex-sans",
+      "weights": [
+        400,
+        600,
+        700
+      ],
+      "italic": true
+    },
+    {
+      "id": "source-serif-4",
+      "italic": true
+    }
+  ],
+  "numberLocale": "en-US"
+}

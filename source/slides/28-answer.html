@@ -1,0 +1,19 @@
+<section class="slide" id="answer" data-layout="verdict">
+<div class="cells l-verdict">
+<header class="head"><p class="kicker">Conclusion · the answer</p><h2>Potentially yes: extra randomness can improve generalization, but at a price</h2></header>
+<div class="cell first scale cut-t" style="padding-block:0"><svg id="slide16-balance" class="viz" width="1744" height="392" viewBox="0 0 1744 392" role="img" aria-label="Balance scale: lower variance on the left pan, more bias on the right pan, resting on the dataset and settings">
+<path d="M290 60H1454" style="fill:none;stroke:var(--pa-text);stroke-width:8"/><path d="M872 60V330M742 330H1002" style="fill:none;stroke:var(--pa-text);stroke-width:8"/><path d="M872 34l26 46h-52z" style="fill:var(--pa-text)"/><path d="M290 60V92M100 238V92H480V238" style="fill:none;stroke:var(--pa-text);stroke-width:3"/><path d="M70 240H510" style="fill:none;stroke:var(--pa-text);stroke-width:8"/><path d="M1454 60V92M1264 238V92H1644V238" style="fill:none;stroke:var(--pa-text);stroke-width:3"/><path d="M1234 240H1674" style="fill:none;stroke:var(--pa-text);stroke-width:8"/><g><rect x="140" y="144" width="300" height="92" style="fill:var(--et)"/><text x="290" y="201" text-anchor="middle" style="font-size:32px;font-weight:700;fill:var(--pa-bg)" xml:space="preserve">lower variance</text></g><g data-step="1" data-anim="fade"><rect x="1304" y="144" width="300" height="92" style="fill:var(--pa-text)"/><text x="1454" y="201" text-anchor="middle" style="font-size:32px;font-weight:700;fill:var(--pa-bg)" xml:space="preserve">more bias</text></g><g data-step="2" data-anim="fade"><text x="872" y="376" text-anchor="middle" style="font-size:30px;font-weight:700" xml:space="preserve">dataset and settings</text></g>
+</svg>
+</div>
+<div class="cell first cut-t"><p class="h3">It can help</p><p style="margin-top:14px">Less alike trees, lower variance: <b>+0.17 to +0.58 points</b> with equal bootstrap</p></div>
+<div class="cell cut-t cut-l f-grey" data-step="2"><p class="h3">It depends</p><p style="margin-top:14px">Bootstrap is randomness too: defaults gave <b>−0.20 points</b></p></div>
+<div class="cell cut-t cut-l" data-step="1"><p class="h3">It has a price</p><p style="margin-top:14px">Weaker trees, more bias: worse at depth 2</p></div>
+<div class="cell first end mid s-ink" data-step="3"><p class="h3">So measure it on unseen data.</p></div>
+<footer class="foot"><span class="page-num"></span><p class="source">Our notebook, sections E and F (1 feature per split); Ensemble methods docs v1.10.0 [4]; Geurts et al. (2006) [1]</p></footer>
+</div>
+<aside class="notes">
+<p><b>What this slide means:</b> the direct answer to the research question, with the evidence for and against.</p>
+<p><b>How to say it:</b> “Can additional randomness improve classification generalization? Potentially, yes.” Press → for each region. “It can help: random thresholds make trees less alike, which lowers variance, and with equal bootstrap that was worth 0.17 to 0.58 percentage points on fresh data. It has a price: each tree is weaker, so with very shallow trees Extra Trees was clearly worse. And it depends: bootstrap is randomness too, and with default settings Random Forest was slightly ahead.” Final band: “So the honest answer is: measure it, on data the model has not seen.”</p>
+<p><b>What the audience should understand:</b> the answer is a qualified yes, explained by the bias-variance trade-off, not a universal winner.</p>
+<p><b>Transition:</b> “To close, the main points in one place.”</p></aside>
+</section>

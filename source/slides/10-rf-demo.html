@@ -1,0 +1,12 @@
+<section class="slide s-demo" id="rf-demo" data-layout="demo-rf" data-steps="8">
+  <header class="dhead"><div class="kicker">Random Forest · demonstration</div>
+    <h2>Watch Random Forest build a tree: sample, pick features, search, keep the best</h2></header>
+  <div class="demo" data-demo="rf"><div class="demo-stage"></div><div class="demo-bar pa-interactive"></div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Conceptual demonstration, computed live in the page from the 16 points shown (not scikit-learn’s code). Settings: 3 trees, max_features = 2, bootstrap on (Random Forest default).</p></div>
+  <aside class="notes">
+    <p><b>What this slide is:</b> a live run of Random Forest on our 16 points. Every number on screen is computed from the points you see. Press → (or Next) to move one step; the buttons and numbered squares jump around; Restart replays.</p>
+    <p><b>How to explain it:</b> Step 1, the data. Step 2, the bootstrap sample: point at a “×2” badge and a faded point, and at the three rows on the right: each tree gets a different sample. Step 3, the feature choice: here both features are allowed (max_features = 2); with 1, the node would draw one feature. From here to step 7 we are inside Tree 1 only, not the original 16 points; the label above the plot says so. Step 4, where thresholds come from: the short marks on the axes are the values in Tree 1’s sample. Between each two neighbours there is one threshold, at the midpoint. Follow the highlighted example: 2.0 and 3.0 give 2.50. The point at 2.5 is faded: it is not in this sample, so it gives no threshold. Nothing is chosen yet. Step 5, each candidate gets a weighted Gini score; the chart on the right shows all of them. Step 6, the lowest score wins; read the calculation underneath. Count draws, not dots: on the right you see 4 circles and 8 triangles, but Tree 1 drew them 3 and 9 times, because ×2 points count twice and faded points count zero. Step 7, the same procedure repeats in each child until the groups are pure. Step 8, two more trees, each from its own sample. Step 9, a new point: the trees vote, and the forest averages their probabilities.</p>
+    <p><b>What the audience should take away:</b> Random Forest adds randomness through the data (bootstrap) and through the features, but at each node it still <i>searches</i> for the best threshold.</p>
+    <p><b>Transition:</b> “Extra Trees keeps almost all of this. It changes one thing: where the thresholds come from.”</p>
+  </aside>
+</section>

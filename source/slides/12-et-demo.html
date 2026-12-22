@@ -1,0 +1,12 @@
+<section class="slide s-demo" id="et-demo" data-layout="demo-et" data-steps="9">
+  <header class="dhead"><div class="kicker">Extra Trees · demonstration</div>
+    <h2>Watch Extra Trees build a tree: draw thresholds at random, then keep the best of them</h2></header>
+  <div class="demo" data-demo="et"><div class="demo-stage"></div><div class="demo-bar pa-interactive"></div></div>
+  <div class="foot"><span class="page-num"></span><p class="source">Conceptual demonstration, computed live in the page from the 16 points shown (not scikit-learn’s code). Settings: 3 trees, max_features = 2, one random threshold per feature, no bootstrap (Extra Trees default).</p></div>
+  <aside class="notes">
+    <p><b>What this slide is:</b> the same 16 points and the same display as the Random Forest demo, now running Extra Trees.</p>
+    <p><b>How to explain it:</b> Step 2 is the first difference: no badges and no faded points, because by default each tree uses the full training set. Say clearly that this is scikit-learn’s default (bootstrap=False), not a law of the method. Step 3 is the same random feature choice as Random Forest. Step 4 is the key step: for each selected feature, the node draws one threshold uniformly between the smallest and largest value in the node. Point at the shaded range on each axis and the marker where the draw landed. Step 5: these two lines are the only candidates, against roughly thirty for Random Forest. Step 6: both are scored with the same weighted Gini. Step 7: the better one is kept. Stress that this is not a blind random cut: the thresholds are random, the choice between them is not. Steps 8 to 10: the tree grows the same way, three trees are combined, and the new point is predicted by averaging.</p>
+    <p><b>What the audience should take away:</b> Extra Trees replaces “search all thresholds” by “draw a few thresholds at random and keep the best”.</p>
+    <p><b>Transition:</b> “Let us put the two side by side.”</p>
+  </aside>
+</section>
